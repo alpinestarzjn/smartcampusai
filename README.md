@@ -1,0 +1,2 @@
+# smartcampusai
+the goated ai
